@@ -94,7 +94,7 @@ export function AtelierHero({ homePath = "/preview/atelier", direction, film, qu
             {direction === 'editorial' && <p className="hero-direction-caption">{language === 'ru' ? 'Коллекция и индивидуальный дизайн' : language === 'uk' ? 'Колекція та індивідуальний дизайн' : 'The collection & your own creation'}</p>}
           </div>
           {portraitPhoto ? <ResponsiveHomeHeroMedia
-            photoAlt={language === 'ru' ? 'Модель в колье, серьгах, кольце и браслете Luminore с бриллиантами' : language === 'uk' ? 'Модель у кольє, сережках, каблучці та браслеті Luminore з діамантами' : 'A model wearing a Luminore diamond necklace, earrings, ring and bracelet'}
+            photoAlt={language === 'ru' ? 'Бриллиантовые украшения Luminore на серых фирменных футлярах' : language === 'uk' ? 'Діамантові прикраси Luminore на сірих фірмових футлярах' : 'Luminore diamond jewellery displayed on grey jewellery cases'}
             />
             : direction || film ? <HeroLoopMedia alt={t.imageAlt} wide={wide} study={study} film={film}
             highQuality={quiet}
